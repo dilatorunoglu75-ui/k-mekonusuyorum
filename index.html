@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kime Konuşuyorum? | Pazarlama Asistanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Kime<span>Konuşuyorum?</span></div>
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#analiz">Hedef Kitle Analizi</a>
+            <a href="#rakip">Rakip Analizi</a>
+            <a href="#hakkinda">Hakkında</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="anasayfa">
+            <div class="hero-content">
+                <span class="tag">AKILLI PAZARLAMA ASİSTANI</span>
+                <h1>Herkese konuşma.<br><span>Doğru kişiye ulaş.</span></h1>
+                <p>
+                    Markanı tanı, hedef kitleni keşfet, rakiplerini analiz et
+                    ve reklam stratejini oluştur.
+                </p>
+                <a href="#analiz" class="main-button">Hedef Kitlemi Belirle →</a>
+            </div>
+        </section>
+
+        <!-- HEDEF KİTLE ANALİZİ -->
+
+        <section class="analysis-section" id="analiz">
+
+            <div class="section-heading">
+                <span class="tag">1. MODÜL</span>
+                <h2>Hedef kitle analizi</h2>
+                <p>Önce markanı tanıyalım ve sana uygun müşteri profilini oluşturalım.</p>
+            </div>
+
+            <form id="targetForm">
+
+                <div class="form-group">
+                    <label for="brand">Marka veya işletme adı</label>
+                    <input type="text" id="brand" placeholder="Örn: Luna Coffee" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="product">Ürün veya hizmetin nedir?</label>
+                    <input type="text" id="product" placeholder="Örn: Özel kahve çeşitleri" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Ürün kategorin</label>
+                    <select id="category" required>
+                        <option value="">Kategori seç</option>
+                        <option value="fashion">Giyim ve moda</option>
+                        <option value="beauty">Kozmetik ve kişisel bakım</option>
+                        <option value="technology">Teknoloji</option>
+                        <option value="food">Yiyecek ve içecek</option>
+                        <option value="education">Eğitim</option>
+                        <option value="sports">Spor ve sağlıklı yaşam</option>
+                        <option value="home">Ev ve yaşam</option>
+                        <option value="other">Diğer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Ürün fiyat aralığın</label>
+                    <select id="price" required>
+                        <option value="">Fiyat aralığı seç</option>
+                        <option value="low">Ekonomik</option>
+                        <option value="medium">Orta segment</option>
+                        <option value="high">Premium / Lüks</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="motivation">Müşterinin satın alma motivasyonu</label>
+                    <select id="motivation" required>
+                        <option value="">Motivasyon seç</option>
+                        <option value="economy">Uygun fiyat ve tasarruf</option>
+                        <option value="quality">Kalite ve dayanıklılık</option>
+                        <option value="prestige">Prestij ve statü</option>
+                        <option value="comfort">Konfor ve kolaylık</option>
+                        <option value="trend">Moda ve yenilikleri takip etmek</option>
+                        <option value="need">Temel bir ihtiyacı karşılamak</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="need">Ürünün hangi ihtiyacı karşılıyor?</label>
+                    <textarea id="need" placeholder="Ürünün müşteriye sağladığı faydayı anlat." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal">Reklam hedefin</label>
+                    <select id="goal" required>
+                        <option value="">Bir hedef seç</option>
+                        <option value="sales">Satışları artırmak</option>
+                        <option value="awareness">Marka bilinirliği kazanmak</option>
+                        <option value="engagement">Etkileşim artırmak</option>
+                        <option value="traffic">Ziyaretçi çekmek</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Hedeflediğin şehir veya bölge</label>
+                    <input type="text" id="location" placeholder="Örn: İstanbul">
+                </div>
+
+                <button type="submit" class="main-button analyze-button">
+                    Hedef Kitlemi Analiz Et →
+                </button>
+
+            </form>
+
+            <div id="result" class="result"></div>
+
+        </section>
+
+        <!-- RAKİP MARKA KARŞILAŞTIRMASI -->
+
+        <section class="analysis-section competitor-section" id="rakip">
+
+            <div class="section-heading">
+                <span class="tag">2. MODÜL</span>
+                <h2>Rakiplerinle arandaki farkı keşfet.</h2>
+                <p>
+                    Kendi markanı rakibinle karşılaştır.
+                    Farklılaşabileceğin alanları ve yeni reklam fırsatlarını keşfet.
+                </p>
+            </div>
+
+            <div class="info-note">
+                <strong>Nasıl çalışır?</strong>
+                <p>
+                    Önce yukarıdaki hedef kitle analizini doldurmalısın.
+                    Ardından rakip markanın bilgilerini girerek karşılaştırma yapabilirsin.
+                </p>
+            </div>
+
+            <form id="comparisonForm">
+
+                <div class="competitor-input-heading">
+                    <span>01</span>
+                    <h3>Rakip marka bilgileri</h3>
+                </div>
+
+                <div class="form-group">
+                    <label for="competitorBrand">Rakip markanın adı</label>
+                    <input type="text" id="competitorBrand"
+                        placeholder="Örn: Coffee House" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="competitorProduct">Rakibin sunduğu ürün veya hizmet</label>
+                    <input type="text" id="competitorProduct"
+                        placeholder="Örn: Özel kahve çeşitleri" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="competitorCategory">Rakibin ürün kategorisi</label>
+                    <select id="competitorCategory" required>
+                        <option value="">Kategori seç</option>
+                        <option value="fashion">Giyim ve moda</option>
+                        <option value="beauty">Kozmetik ve kişisel bakım</option>
+                        <option value="technology">Teknoloji</option>
+                        <option value="food">Yiyecek ve içecek</option>
+                        <option value="education">Eğitim</option>
+                        <option value="sports">Spor ve sağlıklı yaşam</option>
+                        <option value="home">Ev ve yaşam</option>
+                        <option value="other">Diğer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="competitorPrice">Rakibin fiyat segmenti</label>
+                    <select id="competitorPrice" required>
+                        <option value="">Fiyat aralığı seç</option>
+                        <option value="low">Ekonomik</option>
+                        <option value="medium">Orta segment</option>
+                        <option value="high">Premium / Lüks</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="competitorMotivation">Rakibin hitap ettiği satın alma motivasyonu</label>
+                    <select id="competitorMotivation" required>
+                        <option value="">Motivasyon seç</option>
+                        <option value="economy">Uygun fiyat ve tasarruf</option>
+                        <option value="quality">Kalite ve dayanıklılık</option>
+                        <option value="prestige">Prestij ve statü</option>
+                        <option value="comfort">Konfor ve kolaylık</option>
+                        <option value="trend">Moda ve yenilik</option>
+                        <option value="need">Temel ihtiyaç</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="main-button analyze-button">
+                    Markaları Karşılaştır →
+                </button>
+
+            </form>
+
+            <div id="comparisonResult" class="result"></div>
+
+        </section>
+
+        <!-- HAKKINDA -->
+
+        <section class="about" id="hakkinda">
+            <h2>Doğru iletişim, doğru hedef kitleyle başlar.</h2>
+            <p>
+                Kime Konuşuyorum?, işletmelerin hedef kitlelerini
+                tanımlamalarına ve rakipleri karşısında farklılaşma
+                fırsatlarını keşfetmelerine yardımcı olmak amacıyla
+                geliştirilmiş bir dijital pazarlama aracıdır.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Kime Konuşuyorum? | Bir iletişim ve pazarlama projesi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
